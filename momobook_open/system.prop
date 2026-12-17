@@ -1,0 +1,3 @@
+ro.lmk.kill_heaviest_task=true
+ro.lmk.swap_free_low_percentage=10
+ro.lmk.thrashing_limit=30

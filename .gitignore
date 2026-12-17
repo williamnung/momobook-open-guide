@@ -1,0 +1,11 @@
+# Large binaries, downloaded APKs/ZIPs, and device-specific backups
+*.img
+*.bin
+*.apk
+*.zip
+*.tar.gz
+backups/
+downloads/
+tools/
+.DS_Store
+Thumbs.db
